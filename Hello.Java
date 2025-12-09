@@ -11,5 +11,6 @@ public class Hello {
 		static void sayHello() {
 		System.out.println("Commit 4: Inside sayHello method");
 		}
+		System.out.println("Commit 6: End of program");
     }
 }
