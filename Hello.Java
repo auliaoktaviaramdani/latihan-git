@@ -3,7 +3,7 @@ public class Hello {
 	
     public static void main(String[] args) {
         System.out.println("Hello World");
-		System.out.println("Commit 2: Extra message");
+		System.out.println("Commit 5: Extra message fixed");
 		
         // Commit 4: memanggil method baru
         sayHello();
